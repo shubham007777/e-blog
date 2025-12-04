@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>TechPath Blog - Learn Technology</title>
+    <style>
+        body { font-family: Arial, sans-serif; margin: 0; background-color: #f5f5f5; }
+        header { background-image: url("https://images.pexels.com/photos/1181671/pexels-photo-1181671.jpeg"); background-size: cover; background-position: center; padding: 40px 10px; text-align: center; color: white; }
+        header h1 { margin: 0 0 5px; font-size: 32px; }
+        header p { margin: 0; font-size: 16px; }
+        .nav { background-color: #222; text-align: center; padding: 8px 0; }
+        .nav a { color: white; text-decoration: none; margin: 0 15px; font-size: 14px; }
+        .nav a:hover { text-decoration: underline; }
+        .container { width: 90%; max-width: 900px; margin: 20px auto; background: white; padding: 15px; box-sizing: border-box; }
+        h2 { font-size: 22px; margin-top: 0; color: #333; }
+        h3 { font-size: 18px; color: #444; }
+        p { font-size: 14px; line-height: 1.6; }
+        .post-img { width: 100%; max-height: 260px; object-fit: cover; margin-bottom: 10px; }
+        .meta { font-size: 12px; color: #777; margin-bottom: 8px; }
+        .meta span { margin-right: 15px; }
+        .tags span { display: inline-block; font-size: 12px; padding: 3px 6px; margin: 3px 5px 0 0; background-color: #e3f2fd; border-radius: 3px; }
+        .side-box { margin-top: 15px; padding: 10px; background-color: #fafafa; border: 1px solid #eee; }
+        .side-box ul { padding-left: 18px; margin: 5px 0; }
+        .side-box li { font-size: 14px; margin-bottom: 4px; }
+        .comment-box { margin-top: 15px; padding: 10px; background-color: #f9fbe7; border-radius: 4px; }
+        .comment-box label { display: block; font-size: 13px; margin: 6px 0 3px; }
+        .comment-box input, .comment-box textarea { width: 100%; padding: 6px; font-size: 13px; box-sizing: border-box; border: 1px solid #ccc; border-radius: 3px; }
+        .comment-box textarea { height: 80px; }
+        .comment-box button { margin-top: 8px; padding: 7px 15px; font-size: 13px; border: none; border-radius: 3px; background-color: #1976d2; color: white; cursor: pointer; }
+        .comment-box button:hover { background-color: #0d47a1; }
+        footer { text-align: center; font-size: 12px; padding: 10px 0; background-color: #222; color: white; margin-top: 20px; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>TechPath Blog</h1>
+        <p>Simple tech tips for students in India</p>
+    </header>
+    <div class="nav">
+        <a href="#latest">Latest Post</a>
+        <a href="#categories">Categories</a>
+        <a href="#tags">Tags</a>
+        <a href="#comments">Comments</a>
+    </div>
+    <div class="container" id="latest">
+        <h2>Getting Started with UPI and Digital Payments</h2>
+        <div class="meta">
+            <span>Category: Digital India</span>
+            <span>By: Ananya Sharma</span>
+            <span>Updated: Nov 2025</span>
+        </div>
+        <img class="post-img" src="https://images.pexels.com/photos/4968391/pexels-photo-4968391.jpeg" alt="UPI Payment on mobile">
+        <p>UPI (Unified Payments Interface) has changed the way India pays for daily needs, from chai to metro tickets. With apps like BHIM, Google Pay, PhonePe and Paytm, you can send money instantly using just a mobile number or UPI ID.</p>
+        <p>To start, link your Indian bank account with a UPI app, set a UPI PIN, and always keep your OTP and PIN secret. UPI is free for most banks and works 24x7, making it very useful for students, small shop owners and families.</p>
+        <div class="tags" id="tags">
+            <span>#UPI</span>
+            <span>#DigitalIndia</span>
+            <span>#RBI</span>
+            <span>#CashlessIndia</span>
+            <span>#StudentFinance</span>
+        </div>
+        <div class="side-box" id="categories">
+            <h3>Categories</h3>
+            <ul>
+                <li>Digital India &amp; UPI</li>
+                <li>Cyber Security Basics</li>
+                <li>Career in Technology</li>
+                <li>Budget Gadgets for Students</li>
+            </ul>
+        </div>
+        <div class="side-box">
+            <h3>Popular Tags</h3>
+            <ul>
+                <li>RBI Guidelines</li>
+                <li>Online Safety</li>
+                <li>Coding for Beginners</li>
+                <li>Affordable Smartphones in India</li>
+            </ul>
+        </div>
+        <div class="comment-box" id="comments">
+            <h3>Leave a Comment</h3>
+            <p style="font-size:13px;">Have a doubt or tip about UPI, net banking or Indian tech? Share it below.</p>
+            <form>
+                <label for="name">Name</label>
+                <input id="name" type="text" placeholder="Enter your name">
+                <label for="email">Email</label>
+                <input id="email" type="email" placeholder="example@mail.com">
+                <label for="comment">Comment</label>
+                <textarea id="comment" placeholder="Write your comment here"></textarea>
+                <button type="submit">Post
